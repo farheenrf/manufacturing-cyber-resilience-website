@@ -1,4 +1,6 @@
-Manufacturing Cyber Resilience Website — v4
+# Manufacturing Cyber Resilience Toolkit
+
+[![DOI](https://zenodo.org/badge/github/1445010120.svg)](https://doi.org/10.5281/zenodo.24738159)
 
 Upload all .html files and site.css to the ROOT of your GitHub Pages repository. Replace files of the same name. Do not upload the ZIP directly.
 
