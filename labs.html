@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -16,7 +15,7 @@
       <a href="toolkit.html">Segmentation Planner</a>
       <a href="risks.html">Risk Explorer</a>
       <a href="recovery.html">Recovery Planner</a>
-      <a href="labs.html">Labs</a>
+      <a href="labs.html" aria-current="page">Labs</a>
       <a href="research.html">Research</a>
       <a href="about.html">About</a>
       <a href="feedback.html">Feedback</a>
@@ -33,137 +32,55 @@
     </p>
 
     <div class="cards">
-
       <article class="card">
         <h3>Lab 01 · Flat network</h3>
-        <p>
-          Three departments on one subnet. Establish a baseline
-          for reachability.
-        </p>
-        <a href="https://youtu.be/Bq2GFVuUM84"
-           target="_blank" rel="noopener">
-          Watch Lab 01
-        </a>
+        <span class="small" style="color:#08756e">Completed · Simulation</span>
+        <p>Establish baseline reachability between three departments on one subnet.</p>
+        <p><a href="https://youtu.be/Bq2GFVuUM84" target="_blank" rel="noopener">Watch Lab 01</a></p>
       </article>
 
       <article class="card">
         <h3>Lab 02 · VLAN segmentation</h3>
-        <p>
-          Create VLANs 10, 20, and 30. Verify port membership
-          and explain the routing limitation.
-        </p>
-        <a href="https://youtu.be/146XljrteNk"
-           target="_blank" rel="noopener">
-          Watch Lab 02 on YouTube
-        </a>
+        <span class="small" style="color:#08756e">Completed · Simulation</span>
+        <p>Create VLANs 10, 20 and 30, verify port membership and examine routing limitations.</p>
+        <p><a href="https://youtu.be/146XljrteNk" target="_blank" rel="noopener">Watch Lab 02</a></p>
+        <p><a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-02" target="_blank" rel="noopener">View lab evidence</a></p>
       </article>
 
       <article class="card">
         <h3>Lab 03 · Controlled access using ACLs</h3>
-
-        <span class="small" style="color:#08756e">
-          Completed · December 2026
-        </span>
-
-        <p>
-          Implement inter-VLAN routing and extended IPv4
-          Access Control Lists (ACLs) to restrict unnecessary
-          communication between Office and Production networks
-          while preserving legitimate administrative access.
-        </p>
-
-        <p><strong>Experimental results:</strong></p>
-
-        <ul>
-          <li>Office to Production: Allowed before ACL,
-              blocked after ACL.</li>
-          <li>Office to Admin: Allowed before and after ACL.</li>
-          <li>Admin to Production: Allowed before and after ACL.</li>
-        </ul>
-
-        <p>
-          <strong>Key finding:</strong>
-          Selective access control restricted the tested
-          Office-to-Production communication while maintaining
-          the tested legitimate communication paths.
-        </p>
-
-        <p class="small">
-          Cisco Packet Tracer · 16 minutes 15 seconds
-        </p>
-
-        <p>
-          <a href="https://youtu.be/uhf_fUHODt4"
-             target="_blank" rel="noopener">
-            Watch Lab 03 on YouTube
-          </a>
-        </p>
-
-        <p>
-          <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/raw/main/labs/lab-03/Lab-03-Manufacturing-ACL-Final.pkt"
-             target="_blank" rel="noopener">
-            Download Packet Tracer simulation
-          </a>
-        </p>
-
-        <p>
-          <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03/screenshots"
-             target="_blank" rel="noopener">
-            View experimental screenshots
-          </a>
-        </p>
-
-        <p>
-          <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03"
-             target="_blank" rel="noopener">
-            View technical documentation
-          </a>
-        </p>
-
-        <p class="small">
-          Limitations: Results are based on simulated ICMP
-          connectivity tests using stateless ACLs and do not
-          establish comprehensive protection against
-          real-world industrial cyberattacks.
-        </p>
+        <span class="small" style="color:#08756e">Completed · Simulation</span>
+        <p>Restrict Office-to-Production traffic using extended IPv4 ACLs while preserving tested administrative access.</p>
+        <p><a href="https://youtu.be/uhf_fUHODt4" target="_blank" rel="noopener">Watch Lab 03</a> <span class="small">· 16 min 15 sec</span></p>
+        <p><a href="https://github.com/farheenrf/small-manufacturing-network-resilience/raw/main/labs/lab-03/Lab-03-Manufacturing-ACL-Final.pkt" target="_blank" rel="noopener">Download simulation (.pkt)</a></p>
+        <p><a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03/screenshots" target="_blank" rel="noopener">Screenshots</a> · <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03" target="_blank" rel="noopener">Documentation</a></p>
       </article>
 
       <article class="card">
         <h3>Lab 04 · Security testing</h3>
-        <p>
-          Planned: compare approved and unauthorized
-          communications in a controlled lab.
-        </p>
         <span class="small">Planned</span>
+        <p>Compare approved and unauthorized communications in a controlled lab.</p>
       </article>
 
       <article class="card">
         <h3>Lab 05 · Recovery</h3>
-        <p>
-          Planned: configuration backup, restore, and
-          measured recovery time.
-        </p>
         <span class="small">Planned</span>
+        <p>Document configuration backup, restore and measured recovery time.</p>
       </article>
 
       <article class="card">
         <h3>Lab 06 · Practical framework</h3>
-        <p>
-          Planned: implementation considerations,
-          cost assumptions, and expert review.
-        </p>
         <span class="small">Planned</span>
+        <p>Review implementation considerations, cost assumptions and expert feedback.</p>
       </article>
-
     </div>
 
-    <h2>Project source files</h2>
-    <p>
-      <a href="https://github.com/farheenrf/small-manufacturing-network-resilience"
-         target="_blank" rel="noopener">
-        View the GitHub research repository
-      </a>
-    </p>
+    <h2>Research results and project resources</h2>
+    <p>Explore the experimental methodology, before-and-after connectivity results, reproducibility evidence and limitations of the simulations.</p>
+    <p><a href="research.html">View the Research and Evidence Dashboard</a></p>
+    <p><a href="toolkit.html">Open the Interactive Toolkit and Lab Explorer</a></p>
+    <p><a href="https://github.com/farheenrf/small-manufacturing-network-resilience" target="_blank" rel="noopener">View the GitHub research repository</a></p>
+    <div class="notice">These educational simulations illustrate selected network behaviors. They do not establish real-world manufacturing security effectiveness or independent field validation.</div>
   </main>
 
   <footer>
