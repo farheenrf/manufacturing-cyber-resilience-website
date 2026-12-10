@@ -59,12 +59,73 @@
       </article>
 
       <article class="card">
-        <h3>Lab 03 · Controlled access</h3>
+        <h3>Lab 03 · Controlled access using ACLs</h3>
+
+        <span class="small" style="color:#08756e">
+          Completed · December 2026
+        </span>
+
         <p>
-          Planned: add Layer 3 connectivity and test allowed
-          versus denied traffic with ACLs.
+          Implement inter-VLAN routing and extended IPv4
+          Access Control Lists (ACLs) to restrict unnecessary
+          communication between Office and Production networks
+          while preserving legitimate administrative access.
         </p>
-        <span class="small">Planned</span>
+
+        <p><strong>Experimental results:</strong></p>
+
+        <ul>
+          <li>Office to Production: Allowed before ACL,
+              blocked after ACL.</li>
+          <li>Office to Admin: Allowed before and after ACL.</li>
+          <li>Admin to Production: Allowed before and after ACL.</li>
+        </ul>
+
+        <p>
+          <strong>Key finding:</strong>
+          Selective access control restricted the tested
+          Office-to-Production communication while maintaining
+          the tested legitimate communication paths.
+        </p>
+
+        <p class="small">
+          Cisco Packet Tracer · 16 minutes 15 seconds
+        </p>
+
+        <p>
+          <a href="https://youtu.be/uhf_fUHODt4"
+             target="_blank" rel="noopener">
+            Watch Lab 03 on YouTube
+          </a>
+        </p>
+
+        <p>
+          <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/raw/main/labs/lab-03/Lab-03-Manufacturing-ACL-Final.pkt"
+             target="_blank" rel="noopener">
+            Download Packet Tracer simulation
+          </a>
+        </p>
+
+        <p>
+          <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03/screenshots"
+             target="_blank" rel="noopener">
+            View experimental screenshots
+          </a>
+        </p>
+
+        <p>
+          <a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03"
+             target="_blank" rel="noopener">
+            View technical documentation
+          </a>
+        </p>
+
+        <p class="small">
+          Limitations: Results are based on simulated ICMP
+          connectivity tests using stateless ACLs and do not
+          establish comprehensive protection against
+          real-world industrial cyberattacks.
+        </p>
       </article>
 
       <article class="card">
