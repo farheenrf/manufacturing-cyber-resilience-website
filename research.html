@@ -1,1 +1,173 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Free practical cybersecurity education and planning tools for small manufacturers"><title>Research and Evidence | Manufacturing Cyber Resilience</title><link rel="stylesheet" href="site.css"></head><body><header><div class="brand">◈ Manufacturing Cyber Resilience</div><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="assessment.html">Assessment</a><a href="toolkit.html">Segmentation Planner</a><a href="risks.html">Risk Explorer</a><a href="recovery.html">Recovery Planner</a><a href="labs.html">Labs</a><a href="research.html">Research</a><a href="feedback.html">Feedback</a></nav></header><main class="wrap"><span class="eyebrow" style="color:#08756e">Research transparency</span><h1>Research and Evidence Dashboard</h1><p><strong>Working objective:</strong> Develop and evaluate a cost-conscious network segmentation and cyber resilience framework for small U.S. manufacturing businesses.</p><div class="cards"><div class="card"><div class="metric">01</div><h3>Published video</h3><p>Lab 01 baseline networking demonstration.</p></div><div class="card"><div class="metric">02</div><h3>Lab configurations</h3><p>Flat-network and VLAN segmentation scenarios described in the project.</p></div><div class="card"><div class="metric">0</div><h3>Field pilots reported</h3><p>No real manufacturing deployment or field validation claimed.</p></div></div><h2>Evidence status</h2><table><thead><tr><th>Workstream</th><th>Current status</th><th>Interpretation</th></tr></thead><tbody><tr><td>Lab 01 flat network</td><td>Video published</td><td>Baseline reachability only</td></tr><tr><td>Lab 02 VLAN segmentation</td><td>Lab configured; video in progress</td><td>VLAN membership documented; ping failure alone is not proof of security</td></tr><tr><td>Website communication simulator</td><td>Conceptual model available</td><td>Not packet-level emulation or real ACL testing</td></tr><tr><td>24-question assessment</td><td>Self-assessment available</td><td>Self-reported indicators, not audited scores</td></tr><tr><td>Controlled inter-VLAN ACL tests</td><td>Planned</td><td>No results published</td></tr><tr><td>Recovery measurement</td><td>Planned</td><td>No verified recovery performance reported</td></tr><tr><td>Independent expert feedback</td><td>Invited</td><td>No endorsements or reviews claimed</td></tr><tr><td>Manufacturer field pilot</td><td>Not started</td><td>No real-world effectiveness claim</td></tr></tbody></table><h2>Methods we intend to document</h2><div class="cards"><div class="card"><h3>Baseline vs intervention</h3><p>Record the initial topology, policy configuration, intended traffic, and before/after observations.</p></div><div class="card"><h3>Reproducibility</h3><p>Share sanitized configuration commands, test cases, screenshots, and known limitations.</p></div><div class="card"><h3>Manufacturing practicality</h3><p>Review operational safety, required dependencies, maintenance burden, affordability, and vendor support.</p></div></div><h2>Reference frameworks</h2><p><a href="https://www.nist.gov/cyberframework">NIST CSF 2.0</a> · <a href="https://csrc.nist.gov/pubs/sp/800/82/r3/final">NIST SP 800-82 Rev. 3</a> · <a href="https://www.cisa.gov/cross-sector-cybersecurity-performance-goals">CISA Cross-Sector CPGs</a></p><p><a href="https://github.com/farheenrf/small-manufacturing-network-resilience">Research repository and lab files ↗</a></p><div class="notice">References are for context. No endorsement by NIST, CISA, or any manufacturing organization is implied.</div></main><footer>Independent educational research prototype · Not a substitute for a professional IT/OT security assessment · © 2026 Manufacturing Cyber Resilience</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Free practical cybersecurity education and planning tools for small manufacturers">
+  <title>Research and Evidence | Manufacturing Cyber Resilience</title>
+  <link rel="stylesheet" href="site.css">
+  <style>
+    .research-scroll { overflow-x:auto; margin: 1rem 0; }
+    .research-scroll table { width:100%; }
+    .research-chart { margin:1.2rem 0; }
+    .research-chart .test { margin:1.15rem 0; }
+    .research-chart .test h4 { margin:0 0 .5rem; }
+    .research-chart .bar-row { display:grid; grid-template-columns:5.4rem minmax(0,1fr) 5.5rem; gap:.65rem; align-items:center; margin:.4rem 0; font-size:.88rem; }
+    .research-chart .track { height:14px; border-radius:5px; background:#e5edf1; overflow:hidden; }
+    .research-chart .bar { height:100%; border-radius:5px; }
+    .research-chart .before { background:#64748b; }
+    .research-chart .after { background:#08756e; }
+    .research-chart .value { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    .research-resources li { margin:.55rem 0; }
+    .research-status { color:#08756e; font-weight:600; }
+    .research-note { font-size:.9rem; }
+    .research-section { margin:1.6rem 0; }
+    .research-code { white-space:pre; overflow-x:auto; padding:1rem; background:#eef4f6; border-radius:8px; color:#173247; font-size:.85rem; }
+    @media(max-width:420px) { .research-chart .bar-row { grid-template-columns:4.4rem minmax(0,1fr) 4.8rem; gap:.35rem; font-size:.78rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">◈ Manufacturing Cyber Resilience</div>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="assessment.html">Assessment</a>
+      <a href="toolkit.html">Segmentation Planner</a>
+      <a href="risks.html">Risk Explorer</a>
+      <a href="recovery.html">Recovery Planner</a>
+      <a href="labs.html">Labs</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <span class="eyebrow" style="color:#08756e">Research transparency</span>
+    <h1>Research and Evidence Dashboard</h1>
+    <p><strong>Working objective:</strong> Develop and evaluate a cost-conscious network segmentation and cyber resilience framework for small U.S. manufacturing businesses.</p>
+    <p class="small">Evidence status updated December 2026 · Simulation-based research</p>
+    <div class="cards">
+      <div class="card"><div class="metric">03</div><h3>Published videos</h3><p>Flat network, VLAN segmentation and controlled access using ACLs.</p></div>
+      <div class="card"><div class="metric">03</div><h3>Completed simulation labs</h3><p>Baseline networking, VLAN separation and inter-VLAN access control.</p></div>
+      <div class="card"><div class="metric">0</div><h3>Field pilots reported</h3><p>No real manufacturing deployment or field validation claimed.</p></div>
+    </div>
+
+    <section class="research-section" aria-labelledby="results-heading">
+      <h2 id="results-heading">Lab 03 · Controlled inter-VLAN access</h2>
+      <p class="research-status">Completed · Cisco Packet Tracer simulation</p>
+      <p><strong>Research question:</strong> Can a router-based extended IPv4 access control list restrict Office-to-Production communication while preserving the tested Office-to-Admin and Admin-to-Production paths?</p>
+      <div class="cards">
+        <div class="card"><div class="metric">4/4</div><h3>Before ACL</h3><p>Successful Office-to-Production ICMP echo replies in the documented baseline test.</p></div>
+        <div class="card"><div class="metric">0/4</div><h3>After ACL</h3><p>No successful Office-to-Production echo replies in the documented post-ACL test.</p></div>
+        <div class="card"><div class="metric">4/4</div><h3>Admin to Production</h3><p>Successful ICMP echo replies in the documented post-ACL test.</p></div>
+      </div>
+      <div class="card research-section">
+        <h3>Before-and-after connectivity</h3>
+        <p>Successful ICMP echo replies as a proportion of four requests in each selected test. These are individual test runs, not pooled trials or attack prevention rates.</p>
+        <div class="research-chart" role="img" aria-label="Office to Production: before 4 of 4, after 0 of 4. Office to Admin: before 4 of 4, after 3 of 4. Admin to Production: before 4 of 4, after 4 of 4.">
+          <div class="test"><h4>Office → Production</h4>
+            <div class="bar-row"><span>Before</span><div class="track"><div class="bar before" style="width:100%"></div></div><span class="value">4/4 · 100%</span></div>
+            <div class="bar-row"><span>After</span><div class="track"><div class="bar after" style="width:0%"></div></div><span class="value">0/4 · 0%</span></div>
+          </div>
+          <div class="test"><h4>Office → Admin</h4>
+            <div class="bar-row"><span>Before</span><div class="track"><div class="bar before" style="width:100%"></div></div><span class="value">4/4 · 100%</span></div>
+            <div class="bar-row"><span>After</span><div class="track"><div class="bar after" style="width:75%"></div></div><span class="value">3/4 · 75%</span></div>
+          </div>
+          <div class="test"><h4>Admin → Production</h4>
+            <div class="bar-row"><span>Before</span><div class="track"><div class="bar before" style="width:100%"></div></div><span class="value">4/4 · 100%</span></div>
+            <div class="bar-row"><span>After</span><div class="track"><div class="bar after" style="width:100%"></div></div><span class="value">4/4 · 100%</span></div>
+          </div>
+        </div>
+        <div class="research-scroll">
+          <table>
+            <thead><tr><th scope="col">Communication path</th><th scope="col">Before ACL</th><th scope="col">After ACL</th><th scope="col">Policy outcome</th></tr></thead>
+            <tbody>
+              <tr><td>Office → Production</td><td>4/4 replies</td><td>0/4 replies</td><td>Blocked as intended</td></tr>
+              <tr><td>Office → Admin</td><td>4/4 replies</td><td>3/4 replies</td><td>Reachable; one initial timeout</td></tr>
+              <tr><td>Admin → Production</td><td>4/4 replies</td><td>4/4 replies</td><td>Reachable as intended</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="research-note">The selected post-ACL Office-to-Admin screenshot shows one initial timeout followed by three replies. Initial address resolution is a possible explanation, but the cause was not independently established. The initial timeout is retained in the reported result. The Admin-to-Production post-ACL result is from the recorded connectivity test; baseline results are from the documented lab practice.</p>
+        <p><strong>Finding:</strong> The intended restriction was observed for the tested Office-to-Production path, while both tested permitted paths remained reachable.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><h3>ACL verification</h3><p>Router output confirms ACL 100 applied inbound on GigabitEthernet0/1.10.</p><p><strong>4 deny matches</strong> and <strong>4 permit matches</strong> were shown in a captured ACL counter snapshot. These are rule-match counts, not counts of attacks or independent trials.</p></div>
+        <div class="card"><h3>Configuration persistence</h3><p>Router and switch configurations were saved to startup configuration. A restart-and-recovery test is not claimed here.</p></div>
+        <div class="card"><h3>Scope and limitations</h3><p>One simulated topology and selected IPv4 ICMP tests. The ACL is stateless; reverse-direction behavior, application protocols, industrial devices and real-world attack resistance were not established by these tests.</p></div>
+      </div>
+    </section>
+
+    <section class="research-section" aria-labelledby="method-heading">
+      <h2 id="method-heading">Experimental methodology and reproducibility</h2>
+      <p>The Lab 03 experiment uses a Cisco 2911 router, a Cisco 2960-24TT switch and three simulated departmental PCs. Router GigabitEthernet0/1 connects to switch FastEthernet0/24 as an 802.1Q trunk.</p>
+      <div class="research-scroll"><table>
+        <thead><tr><th scope="col">Department</th><th scope="col">VLAN</th><th scope="col">Switch port</th><th scope="col">PC address (/24)</th><th scope="col">Gateway</th></tr></thead>
+        <tbody>
+          <tr><td>Office</td><td>10</td><td>Fa0/1</td><td>192.168.10.10</td><td>192.168.10.1</td></tr>
+          <tr><td>Admin</td><td>20</td><td>Fa0/2</td><td>192.168.20.20</td><td>192.168.20.1</td></tr>
+          <tr><td>Production</td><td>30</td><td>Fa0/3</td><td>192.168.30.30</td><td>192.168.30.1</td></tr>
+        </tbody>
+      </table></div>
+      <div class="card research-section">
+        <h3>Test procedure</h3>
+        <ol>
+          <li>Configure VLAN membership, the trunk and router subinterfaces; verify gateway reachability.</li>
+          <li>Record baseline inter-VLAN ICMP connectivity before applying ACL 100.</li>
+          <li>Apply the extended ACL inbound on the Office router subinterface.</li>
+          <li>Repeat selected connectivity tests and verify the ACL assignment and rule-match counters.</li>
+          <li>Save device configurations and preserve the simulation, screenshots and video demonstration.</li>
+        </ol>
+        <h3>Intervention configuration</h3>
+        <pre class="research-code"><code>configure terminal
+access-list 100 deny ip 192.168.10.0 0.0.0.255 192.168.30.0 0.0.0.255
+access-list 100 permit ip any any
+interface gigabitEthernet 0/1.10
+ip access-group 100 in
+end
+show access-lists
+show ip interface gigabitEthernet 0/1.10</code></pre>
+        <p class="small">This example is for the documented simulated topology, not a production-ready IT/OT security policy. The broad permit rule is not a least-privilege policy for all other traffic.</p>
+      </div>
+      <div class="card research-section">
+        <h3>Public experimental resources</h3>
+        <ul class="research-resources">
+          <li><a href="https://youtu.be/uhf_fUHODt4" target="_blank" rel="noopener">Watch Lab 03 video demonstration</a> (16 min 15 sec)</li>
+          <li><a href="https://github.com/farheenrf/small-manufacturing-network-resilience/raw/main/labs/lab-03/Lab-03-Manufacturing-ACL-Final.pkt" target="_blank" rel="noopener">Download final Lab 03 Packet Tracer simulation (.pkt)</a></li>
+          <li><a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03/screenshots" target="_blank" rel="noopener">View eight uploaded experimental screenshots</a></li>
+          <li><a href="https://github.com/farheenrf/small-manufacturing-network-resilience/tree/main/labs/lab-03" target="_blank" rel="noopener">Read Lab 03 technical documentation</a></li>
+          <li><a href="labs.html">Browse all published learning labs</a></li>
+          <li><a href="toolkit.html">Open the interactive toolkit</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <h2>Evidence status</h2>
+    <div class="research-scroll"><table>
+      <thead><tr><th scope="col">Workstream</th><th scope="col">Current status</th><th scope="col">Interpretation</th></tr></thead>
+      <tbody>
+        <tr><td>Lab 01 flat network</td><td>Simulation completed; video published</td><td>Baseline reachability only</td></tr>
+        <tr><td>Lab 02 VLAN segmentation</td><td>Simulation completed; video and evidence published</td><td>VLAN membership documented; ping failure alone is not proof of security</td></tr>
+        <tr><td>Lab 03 controlled inter-VLAN ACL tests</td><td>Simulation completed; video, results and resources published</td><td>Selected connectivity and ACL behavior verified in simulation</td></tr>
+        <tr><td>Lab 04 security testing</td><td>Further testing planned; results not published here</td><td>No additional security test results claimed</td></tr>
+        <tr><td>Lab 05 recovery measurement</td><td>Planned</td><td>No verified recovery performance reported</td></tr>
+        <tr><td>Lab 06 practical framework</td><td>Planned</td><td>Implementation considerations and expert review remain to be documented</td></tr>
+        <tr><td>Website communication simulator</td><td>Conceptual model available</td><td>Not packet-level emulation or real ACL testing</td></tr>
+        <tr><td>24-question assessment</td><td>Self-assessment available</td><td>Self-reported indicators, not audited scores</td></tr>
+        <tr><td>Independent expert feedback</td><td>Invited</td><td>No endorsements or independent reviews claimed here</td></tr>
+        <tr><td>Manufacturer field pilot</td><td>Not started</td><td>No real-world effectiveness claim</td></tr>
+      </tbody>
+    </table></div>
+    <h2>Research methods and next steps</h2>
+    <div class="cards">
+      <div class="card"><h3>Baseline vs intervention</h3><p>Record topology, policy configuration, intended traffic and before/after observations. Expand testing with repeat trials, reverse-direction and application-level cases.</p></div>
+      <div class="card"><h3>Reproducibility</h3><p>Share sanitized configuration commands, test cases, screenshots and known limitations. Preserve versioned research materials.</p></div>
+      <div class="card"><h3>Manufacturing practicality</h3><p>Review operational safety, required dependencies, maintenance burden, affordability and vendor support. Seek independent technical feedback and appropriate field validation.</p></div>
+    </div>
+    <h2>Reference frameworks</h2>
+    <p><a href="https://www.nist.gov/cyberframework">NIST CSF 2.0</a> · <a href="https://csrc.nist.gov/pubs/sp/800/82/r3/final">NIST SP 800-82 Rev. 3</a> · <a href="https://www.cisa.gov/cross-sector-cybersecurity-performance-goals">CISA Cross-Sector CPGs</a></p>
+    <p><a href="https://github.com/farheenrf/small-manufacturing-network-resilience">Research repository and lab files ↗</a></p>
+    <div class="notice">References are for context. No endorsement by NIST, CISA, or any manufacturing organization is implied. Simulation findings do not establish real-world effectiveness, regulatory compliance or production readiness.</div>
+  </main>
+  <footer>Independent educational research prototype · Not a substitute for a professional IT/OT security assessment · © 2026 Manufacturing Cyber Resilience</footer>
+</body>
+</html>
